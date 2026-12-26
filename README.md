@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hola, soy Tiziano 👋
 
-<!--
-**tizimessina/tizimessina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudio Ingeniería en Sistemas en la UTN FRRo (Rosario).
+Me interesan las redes, sysadmin/cloud y la IA.
 
-Here are some ideas to get you started:
+### Proyectos
+- **[homelab](https://github.com/tizimessina/homelab)**: servicios self-hosted con Docker, DNS propio, reverse proxy y monitoreo.
+- **[tizimessina.com.ar](https://tizimessina.com.ar)**: mi sitio personal.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack
+TypeScript · Docker · Linux
+
+### Contacto
+[LinkedIn](https://linkedin.com/in/tizimessina)
