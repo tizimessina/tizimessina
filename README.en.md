@@ -28,15 +28,10 @@ The code is private. The [landing page](https://meli.tga-system.com.ar) is publi
 
 A 2014 Lenovo all-in-one with a dual-core Celeron and 4 GB of RAM runs Argos, AgroApp and my home’s DNS.
 
-```mermaid
-flowchart LR
-    I["Internet"] --> T["Cloudflare Tunnel"] --> C["Caddy"]
-    H["Home network"] --> C
-    H -- "DNS" --> P["Pi-hole"] --> U["Unbound"]
-    C --> A["Argos"] --> D[("PostgreSQL")]
-    C -- "home only" --> G["AgroApp"]
-    K["Uptime Kuma"] -- "alerts" --> M["Telegram"]
-```
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="img/homelab-en-dark.webp">
+<img src="img/homelab-en-light.webp" width="100%" alt="Homelab diagram: internet traffic enters through Cloudflare Tunnel to Caddy, which leads to Argos and its PostgreSQL database. The home network uses Caddy to reach AgroApp, and Pi-hole with Unbound for DNS. Uptime Kuma sends alerts to Telegram.">
+</picture>
 
 The repo also records what breaks and how I tracked it down. Once, an `apt upgrade` silently undid one of my fixes, and DNS only failed three days later, on a reboot. I found it by comparing the file’s change time with the apt log.
 
